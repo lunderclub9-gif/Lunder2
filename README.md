@@ -4,7 +4,7 @@ A reusable Agent Skills library for building and maintaining LUNDER'S 3D STUDIO 
 
 ## What is included
 
-- 19 skills from the supplied `LUNDERS_SKILLS_PACKAGE.md` (6 foundational/technical skills and 13 LUNDER-specific skills).
+- 19 skills from the supplied LUNDER skills specification (6 foundational/technical skills and 13 LUNDER-specific skills).
 - 4 additional LUNDER skills: database architecture, visual QA, SEO & growth, and deployment operations.
 - `AGENTS.md` with repository-wide operating rules.
 - Freebuff setup and activation guide.
@@ -27,4 +27,4 @@ The six foundational skills are project-focused adaptations based on the supplie
 - [Anthropic Skills](https://github.com/anthropics/skills)
 - [Code Review Skill](https://github.com/awesome-skills/code-review-skill)
 
-The 17? Actually 13 LUNDER-specific skills plus 4 additional skills are original LUNDER project instructions in this repository.
+The 13 LUNDER-specific skills and 4 additional operational skills are project instructions written for this package.
